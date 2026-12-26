@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Explore 14 interactive physics simulations in Gravity Studio, created by Mr. B Sai Radha Krishna Patel.">
+  <title>Gravity Studio — Interactive Physics Lab</title>
+  <link rel="stylesheet" href="gravity-studio.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="top-bar">
+      <a class="brand" href="#top" aria-label="Physics in Motion home">
+        <span class="brand-mark" aria-hidden="true">Φ</span>
+        <span class="brand-copy"><span class="eyebrow">AN INTERACTIVE PHYSICS LAB</span><strong>Physics in Motion</strong></span>
+      </a>
+      <div class="header-note">
+        <span class="advanced-badge">ADVANCED PHYSICS EXPLORER</span>
+        <span class="live-dot"></span>
+        <span>14 TOPICS · ONE CURIOUS MIND</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="topic-nav" aria-label="Physics topics">
+    <div class="topic-nav-inner">
+      <p class="nav-label">EXPLORE A TOPIC</p>
+      <div class="topic-tabs" id="topicTabs" role="tablist" aria-label="Choose a physics simulation"></div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow intro-eyebrow">THE UNIVERSE, YOURS TO EXPLORE</p>
+        <h1>Physics you can<br><span>play with.</span></h1>
+      </div>
+      <p class="intro-copy">Pick a topic, change the conditions, and see what nature does. Fourteen interactive models turn big ideas into something you can explore.</p>
+    </section>
+
+    <section class="lab-layout" aria-label="Interactive physics simulation">
+      <section class="sim-panel" id="simulationPanel" role="tabpanel" aria-labelledby="topicTitle">
+        <div class="simulation-heading">
+          <div class="simulation-title">
+            <p class="eyebrow" id="topicCounter">01 / 14 · GRAVITY</p>
+            <h2 id="topicTitle">N-body gravitation</h2>
+            <p id="topicDescription" class="topic-description"></p>
+          </div>
+          <span class="model-badge" id="modelBadge">NEWTONIAN MODEL</span>
+        </div>
+
+        <div class="simulation-stage">
+          <canvas id="simulationCanvas" aria-label="Animated interactive physics simulation"></canvas>
+          <div class="stage-label"><span class="stage-pulse"></span><span id="stageLabel">MODEL RUNNING</span></div>
+          <div class="stage-hint">Drag the controls to change the model</div>
+        </div>
+
+        <div class="metrics-row" id="metricsRow" aria-live="polite"></div>
+
+        <div class="model-explainer">
+          <div class="equation-mark" aria-hidden="true">∑</div>
+          <div>
+            <p class="eyebrow">WHAT YOU'RE SEEING</p>
+            <p id="modelDescription" class="model-description"></p>
+            <p id="equationText" class="equation-text"></p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="controls-panel" aria-label="Simulation controls">
+        <div class="controls-heading">
+          <div>
+            <p class="eyebrow">YOUR EXPERIMENT</p>
+            <h2>Adjust the model</h2>
+          </div>
+          <span class="control-mark" aria-hidden="true">⌘</span>
+        </div>
+        <p class="controls-intro">Move a slider to see how changing one variable affects the system.</p>
+        <div class="control-list" id="controlList" tabindex="0" aria-label="Scrollable simulation controls"></div>
+        <div class="controls-actions">
+          <button type="button" class="button-primary" id="runButton"><span id="runIcon" aria-hidden="true">Ⅱ</span><span id="runText">Pause</span></button>
+          <button type="button" class="button-secondary" id="resetButton"><span aria-hidden="true">↺</span> Reset</button>
+        </div>
+        <p class="controls-status" id="controlsStatus"><span>✦</span> Every model is a learning visualization.</p>
+      </aside>
+    </section>
+
+    <section class="topic-library" id="topic-library">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE WHOLE PHYSICS PLAYGROUND</p>
+          <h2>Fourteen ways to <span>see the world.</span></h2>
+        </div>
+        <p>Choose any topic to jump straight into its simulation.</p>
+      </div>
+      <div class="topic-cards" id="topicCards"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">Φ</span><span class="brand-copy"><span class="eyebrow">PHYSICS IN MOTION</span><strong>Keep asking why.</strong></span></a>
+    <div class="footer-credit">
+      <span>Created by Mr. B Sai Radha Krishna Patel</span>
+      <strong>Built with curiosity by B. Sai Radha Krishna Patel.</strong>
+    </div>
+    <button class="replay-button" id="replayCelebrationButton" type="button">✦ Replay celebration</button>
+  </footer>
+
+  <canvas class="celebration-canvas" id="celebrationCanvas" aria-hidden="true"></canvas>
+  <button class="floating-top-pill" id="floatingTopButton" type="button" aria-label="Scroll back to the top" hidden>↑ Top</button>
+
+  <script src="gravity-studio.js"></script>
+</body>
+</html>
